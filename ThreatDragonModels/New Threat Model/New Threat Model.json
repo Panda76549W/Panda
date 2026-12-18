@@ -24,31 +24,30 @@
         "cells": [
           {
             "position": {
-              "x": 60.00000000000006,
-              "y": 10
+              "x": 139.99999999999818,
+              "y": 39.99999999999923
             },
             "size": {
-              "width": 630,
-              "height": 490
+              "width": 550,
+              "height": 390
             },
             "attrs": {
               "label": {
-                "text": "urządzenie- użytkownik "
+                "text": "przeglądarka Użytkownika "
               }
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "bc58272d-422c-45dc-b9bd-5454c8afc75f",
+            "id": "d15f3e39-8fb3-4594-94e8-727b2e2c7edd",
             "zIndex": -1,
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "urządzenie- użytkownik ",
+              "name": "przeglądarka Użytkownika ",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
               "crossingFlows": [],
               "containedElements": [
-                "c66cc8cb-89d5-491f-ace4-d8633fdf4f70",
                 "2172993a-fddf-4e52-8891-1115bd4e19a1",
                 "8b9a16ef-6f41-4d8e-bd95-c30c439b7611"
               ]
@@ -56,74 +55,46 @@
           },
           {
             "position": {
-              "x": 700,
-              "y": 230
+              "x": 722,
+              "y": 230.0000000000001
             },
             "size": {
               "width": 480,
-              "height": 270
-            },
-            "attrs": {
-              "label": {
-                "text": "System Canva "
-              }
+              "height": 250
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "ad2efe98-1295-4f69-96f3-1f1f253396d9",
+            "id": "91468d61-6ae6-4e4c-89aa-e779b2fe4a2f",
             "zIndex": -1,
             "data": {
               "type": "tm.BoundaryBox",
-              "name": "System Canva ",
+              "name": "",
               "description": "",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
               "crossingFlows": [
-                "e6c7890d-7fd0-4020-9859-bc99ebe2fa2e"
+                "e6c7890d-7fd0-4020-9859-bc99ebe2fa2e",
+                "90676559-90b4-4ba4-bec8-d3bd9d647064"
               ],
               "containedElements": [
                 "10fc19c4-a67d-4cd4-ad5c-62047a0c3d7c",
                 "c221f2a5-7315-4002-bffe-31b29259b5c3"
               ]
-            }
-          },
-          {
-            "position": {
-              "x": 710,
-              "y": 65
             },
-            "size": {
-              "width": 570,
-              "height": 160
-            },
-            "attrs": {
-              "label": {
-                "text": "system Google "
-              }
-            },
-            "visible": true,
-            "shape": "trust-boundary-box",
-            "id": "7ac8be72-9dfc-46cf-84f7-d8850db8557f",
-            "zIndex": -1,
-            "data": {
-              "type": "tm.BoundaryBox",
-              "name": "system Google ",
-              "description": "",
-              "isTrustBoundary": true,
-              "hasOpenThreats": false,
-              "crossingFlows": [
-                "e6c7890d-7fd0-4020-9859-bc99ebe2fa2e"
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "boundary",
+                "button-remove"
               ],
-              "containedElements": [
-                "80ee84c6-4bf0-41aa-8296-94408956f0a8",
-                "b2176f51-f6b4-42df-8c87-7fc958d00a96"
-              ]
+              "name": null
             }
           },
           {
             "position": {
-              "x": 80,
-              "y": 45
+              "x": 27.49999999999818,
+              "y": 60
             },
             "size": {
               "width": 112.5,
@@ -240,7 +211,7 @@
           {
             "position": {
               "x": 790,
-              "y": 150
+              "y": 140
             },
             "size": {
               "width": 180,
@@ -840,8 +811,7 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "ad2efe98-1295-4f69-96f3-1f1f253396d9",
-                "7ac8be72-9dfc-46cf-84f7-d8850db8557f"
+                "91468d61-6ae6-4e4c-89aa-e779b2fe4a2f"
               ]
             },
             "labels": [
@@ -872,6 +842,60 @@
               {
                 "x": 970,
                 "y": 290
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "prośba autoryzacji ",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "91468d61-6ae6-4e4c-89aa-e779b2fe4a2f"
+              ]
+            },
+            "labels": [
+              "prośba autoryzacji "
+            ],
+            "id": "90676559-90b4-4ba4-bec8-d3bd9d647064",
+            "source": {
+              "x": 790,
+              "y": 210
+            },
+            "target": {
+              "cell": "10fc19c4-a67d-4cd4-ad5c-62047a0c3d7c",
+              "port": "8eb23437-c445-439b-9c0f-c262087eab9d"
+            },
+            "vertices": [
+              {
+                "x": 810,
+                "y": 310
               }
             ]
           },
@@ -993,65 +1017,9 @@
             }
           },
           {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "prośba autoryzacji ",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "prośba autoryzacji "
-            ],
-            "id": "2f71cf60-64dc-4e1e-8f66-ccd55b068980",
-            "source": {
-              "x": 540,
-              "y": 110
-            },
-            "target": {
-              "x": 786,
-              "y": 187
-            },
-            "vertices": [
-              {
-                "x": 710,
-                "y": 150
-              },
-              {
-                "x": 752,
-                "y": 162
-              }
-            ],
-            "zIndex": 12
-          },
-          {
             "position": {
-              "x": 760,
-              "y": 260
+              "x": 740,
+              "y": 290
             },
             "size": {
               "width": 140,
